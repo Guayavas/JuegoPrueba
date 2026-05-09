@@ -1,0 +1,23 @@
+# Información Ambiental del Proyecto
+
+## Contexto del Juego
+En el año 2150, la Tierra ha agotado gran parte de sus recursos naturales debido al descuido ambiental del pasado. La humanidad se ha visto obligada a luchar por los escasos recursos que quedan en el cinturón de asteroides y en la chatarra espacial acumulada durante décadas.
+
+Esta batalla no es solo por la supervivencia, sino un recordatorio de lo que perdimos. El juego busca concienciar a los jugadores sobre la importancia de la sostenibilidad y el cuidado de nuestro hogar original: la Tierra.
+
+## Consejos para el Cuidado Ambiental (Tips de Carga)
+
+1. **Gestión de Residuos:** "La chatarra espacial es el reflejo de nuestra gestión en la Tierra. ¡Recicla hoy para no limpiar el espacio mañana!"
+2. **Energía Limpia:** "Incluso en el espacio, la energía solar es vital. Usa fuentes renovables siempre que sea posible."
+3. **Consumo Responsable:** "No extraigas más de lo que necesitas. La avaricia agotó nuestro primer hogar."
+4. **Protección de Ecosistemas:** "Cada planta cuenta. Un pequeño jardín en tu balcón ayuda a la biodiversidad urbana."
+5. **Movilidad Sostenible:** "Si puedes caminar o ir en bici, no uses el coche. Menos emisiones, más aire puro."
+6. **Agua es Vida:** "El agua potable será más valiosa que el combustible espacial. ¡Cuídala!"
+7. **Reducción de Plásticos:** "Un plástico tarda 500 años en degradarse. Evítalo para que no termine en nuestros océanos."
+8. **Conciencia Global:** "No hay un planeta B. Nuestra misión es proteger el único que tenemos."
+
+## Enlaces de Interés (Para el Panel Lateral)
+- [Naciones Unidas - Objetivos de Desarrollo Sostenible](https://www.un.org/sustainabledevelopment/es/)
+- [Greenpeace - Actúa por el Clima](https://es.greenpeace.org/)
+- [WWF - Juntos por el Planeta](https://www.wwf.es/)
+- [Ecoembes - Aprende a Reciclar](https://www.ecoembes.com/)
